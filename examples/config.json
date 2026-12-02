@@ -1,0 +1,4 @@
+{
+  "banned_names": ["Internal Placeholder", "Unreleased Codename"],
+  "match_mode": "whole_word"
+}
